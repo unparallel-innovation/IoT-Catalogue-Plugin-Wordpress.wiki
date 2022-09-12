@@ -40,5 +40,5 @@ Instructions on how to install the plugin from through the releases page on a Wo
 
 * The components and validations added could be consulted on the admin menu.
 
-![List Components](images/plugin_installation/image11.png)
+![List Components](images/plugin_installation/image11_2.png)
 ![List Components](images/plugin_installation/image12.png)
