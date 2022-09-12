@@ -28,7 +28,7 @@ Instructions on how to install the plugin from through the releases page on a Wo
 
 ![Activate plugin](images/plugin_installation/image7.png)
 
-# Create subscription
+# Create a subscription
 
 * Navigate to the recently created "IoT Catalogue" option on the left area of the admin Page
 
