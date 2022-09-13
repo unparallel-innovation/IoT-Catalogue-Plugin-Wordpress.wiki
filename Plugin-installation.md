@@ -1,8 +1,4 @@
-Instructions on how to install the plugin from through the releases page on a WordPress instance.
-
-
-
-
+Instructions on how to install the plugin on a WordPress instance.
 
 # Download the plugin ZIP file
 
