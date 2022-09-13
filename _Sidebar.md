@@ -4,4 +4,4 @@
   * [[List Components and Validations]]
   * [[Search]]
   * [[Details page]]
-* [[Knwon Issues]]
+* [[Known Issues]]
