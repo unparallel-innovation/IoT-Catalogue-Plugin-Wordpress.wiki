@@ -1,6 +1,6 @@
-When data is added to the WordPress instance a detail render of the page content is added for each element.
+For each data element added to the WordPress instance an HTML page is created containing detailed information about the element.
 
-* When listing Components or Validations is possible to obtain detailed information by clicking on the element.
+* When listing Components or Validations is possible to obtain this detailed information by clicking on the element.
 
 ![Components listing](images/details_page/image1.png)
 
@@ -8,12 +8,11 @@ When data is added to the WordPress instance a detail render of the page content
 	* Name
 	* Image (case exists)
 	* Description
-	* Native interactive IoT Catalogue bars
+	* Interactive IoT Catalogue bars
 
 ![Component details](images/details_page/image2.png)
 
-* is also possible to navigate between components pages inside a detail page.
-
+* When consulting a component is possible to navigate to another related component or validation.
 
 ![Component details](images/details_page/image3.png)
 ![Component details](images/details_page/image4.png)
