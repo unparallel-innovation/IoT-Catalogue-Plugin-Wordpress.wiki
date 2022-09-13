@@ -4,7 +4,7 @@ For each data element added to the WordPress instance an HTML page is created co
 
 ![Components listing](images/details_page/image1.png)
 
-* Is possible to following detailed information regarding an element:
+* The following information is available for each element:
 	* Name
 	* Image (case exists)
 	* Description
