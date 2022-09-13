@@ -22,7 +22,7 @@ This problem is expected to be solved on an next version of this plugin, but for
 
 ## Workaround
 
-The workaround available is refresh the permalinks on the WordPress, by following these steps
+The workaround available is to refresh the permalinks on the WordPress, by following these steps.
 
 * Go to Settings -> Permalinks
 
