@@ -13,7 +13,6 @@ This guide was done using [Sinatra WordPress theme](https://pt.wordpress.org/the
 
 * Click "Add items" then on "Components" -> "All Components" and "Validations" -> "All Validations".
 
-
 ![Add Items](images/add_list_pages/image4.png)
 ![Add Components](images/add_list_pages/image5.png)
 ![Edit Validations](images/add_list_pages/image6.png)
@@ -23,7 +22,6 @@ This guide was done using [Sinatra WordPress theme](https://pt.wordpress.org/the
 
 ![Publish](images/add_list_pages/image7.png)
 ![Home page](images/add_list_pages/image8.png)
-
 
 * Clicking on "All Components" and "All Validations" shows a list of all Components and Validations.
 
