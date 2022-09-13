@@ -1,4 +1,4 @@
-The data which is added to IoT Catalogue through the subscription is automatically indexed on the WordPress search engine.
+The data added to IoT Catalogue through the subscription is automatically indexed on the WordPress search engine.
 
 The following instructions shows how to make a simple search query:
 
