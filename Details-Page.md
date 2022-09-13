@@ -12,7 +12,7 @@ For each data element added to the WordPress instance an HTML page is created co
 
 ![Component details](images/details_page/image2.png)
 
-* When consulting a component is possible to navigate to another related component or validation.
+* When seeing a component is possible to navigate to another related component or validation.
 
 ![Component details](images/details_page/image3.png)
 ![Component details](images/details_page/image4.png)
