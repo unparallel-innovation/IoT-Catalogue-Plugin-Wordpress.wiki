@@ -1,5 +1,6 @@
 * [[Plugin Installation]]
 * [[Usage]]
+  * [[Create a data subscription]]
   * [[List Components and Validations]]
   * [[Search]]
   * [[Details page]]
