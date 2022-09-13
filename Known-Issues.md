@@ -9,11 +9,11 @@ This problem is expected to be solved on an next version of this plugin, but for
 * Change the Component singular and plural name to "Tool" and "Tools" respectively.
 * Click save and wait.
 
-![Change component to tool](images/known_issues/image1.png)
+![Change component to tool](images/known_issues/image1_2.png)
 
 * Try to open a "Tool"
 
-![Open a tool](images/known_issues/image2.png)
+![Open a tool](images/known_issues/image2_2.png)
 ![Open a tool](images/known_issues/image3.png)
 
 * The page will fail opening giving an 404 error.
