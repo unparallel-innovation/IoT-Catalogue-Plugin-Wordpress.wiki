@@ -2,3 +2,4 @@ When data is added to the WordPress instance is added with a custom post type bo
 
 * [[List Components and Validations]]
 * [Native integration on the search](search)
+* [Detailed information about Components and Validations](details-page)
