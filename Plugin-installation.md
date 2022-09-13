@@ -24,4 +24,4 @@ Instructions on how to install the plugin on a WordPress instance.
 
 ![Activate plugin](images/plugin_installation/image7.png)
 
-* The plugin now is activates, please consult the [[usage]] page for further instuctions on how to use the plugin.
+* The plugin now is activated, please consult the [[usage]] page for further instuctions on how to use the plugin.
