@@ -1,6 +1,6 @@
 For each data element added to the WordPress instance an HTML page is created containing detailed information about the element.
 
-* When listing Components or Validations is possible to obtain this detailed information by clicking on the element.
+* When listing Components or Validations is possible to obtain detailed information by clicking on the element.
 
 ![Components listing](images/details_page/image1.png)
 
