@@ -4,7 +4,7 @@
 
 ![Add Subscription](images/create_subscription/image1.png)
 
-* Enter a valid token, the remaining settings have defaults values which could be changed, click on "Save Settings" and wait for the data synchronization process to finish.
+* Enter a valid token, the remaining settings have defaults values which could be changed, click on "Save Settings" and wait for the data synchronisation process to finish.
 
 ![Add settings](images/create_subscription/image2.png)
 
