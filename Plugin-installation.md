@@ -12,11 +12,11 @@ Instructions on how to install the plugin on a WordPress instance.
 
 # Install the plugin
 
-* Go to the "Add New Plugin" page by navigating to Admin Page -> Plugins -> Add New
+* Go to the "Add New Plugin" page by navigating to Admin Page -> Plugins -> Add New.
 
 ![Add New Plugin page](images/plugin_installation/image3.png)
 
-* Click on "Upload Plugin" on the top left, select the ZIP file and then click on "Install Now"
+* Click on "Upload Plugin" on the top left, select the ZIP file and then click on "Install Now".
 
 ![Install the plugin](images/plugin_installation/image6.png)
 
@@ -26,15 +26,15 @@ Instructions on how to install the plugin on a WordPress instance.
 
 # Create a subscription
 
-* Navigate to the recently created "IoT Catalogue" option on the left area of the admin Page
+* Navigate to the recently created "IoT Catalogue" option on the left area of the admin Page.
 
 ![Add Subscription](images/plugin_installation/image9.png)
 
-* Enter a valid token, the other default settings could be also changed, click on "Save Settings" and wait for the data synchronization process to finish
+* Enter a valid token, the other default settings could be also changed, click on "Save Settings" and wait for the data synchronization process to finish.
 
 ![Add settings](images/plugin_installation/image10.png)
 
-* The components and validations added could be consulted on the admin menu.
+* The data added could be viewed and managed, using the "components" and "validations" menu options on the left.
 
 ![List Components](images/plugin_installation/image11_2.png)
 ![List Components](images/plugin_installation/image12.png)
