@@ -1,6 +1,6 @@
 Instructions on how to add a link to list all components and validations to the navigation menu.
 
-This guide was doing using [Sinatra WordPress theme](https://pt.wordpress.org/themes/sinatra), it could vary when using other themes.
+This guide was done using [Sinatra WordPress theme](https://pt.wordpress.org/themes/sinatra), it could vary when using other themes.
 
 * Open the home page using an admin account, and click on "Customize" on the top menu.
 
