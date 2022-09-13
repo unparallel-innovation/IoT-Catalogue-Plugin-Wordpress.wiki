@@ -1,6 +1,6 @@
 # Component or Validation link doesn't work after updating the type name
 
-There is a known issue which happens when changing the type name of a element type, for example changing "Components" to "Tools"
+There is a known issue which happens when changing the type name of a element type, for example changing "Components" to "Tools".
 
 This problem is expected to be solved on an next version of this plugin, but for now there is a well known workaround to overcome this issue.
 
