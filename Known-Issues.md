@@ -37,3 +37,11 @@ The workaround available is to refresh the permalinks on the WordPress, by follo
 ![Opening tool](images/known_issues/image7.png)
 ![Opening tool](images/known_issues/image8.png)
 ![Opening tool](images/known_issues/image9.png)
+
+# Tag and website info of the element is not appearing after the 1.2.0 update
+
+This happens because the render of the element is generated during the subscription.
+
+## Workaround
+
+* Delete the subscription and resubscribe using the same token.
