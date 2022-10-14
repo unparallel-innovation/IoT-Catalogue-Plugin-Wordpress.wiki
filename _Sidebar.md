@@ -5,4 +5,3 @@
   * [[Search]]
   * [[Details page]]
 * [[Known Issues]]
-  * [[Component or Validation link doesn't work after updating the type name]]
