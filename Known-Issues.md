@@ -44,4 +44,4 @@ This happens because the render of the element is generated during the subscript
 
 ## Workaround
 
-* Delete the subscription and resubscribe using the same token on the IoT-Catalogue setting page.
+* Delete the subscription and resubscribe using the same token on the "IoT Catalogue" setting page.
