@@ -20,8 +20,12 @@ Instructions on how to install the plugin on a WordPress instance.
 
 ![Install the plugin](images/plugin_installation/image6.png)
 
+* If your are updating the plugin you must confirm the update by clicking on "Replace current with upload", on the following step.
+
+![Install the plugin](images/plugin_installation/image6_2.png)
+
 * After the installation the plugin must be activated
 
 ![Activate plugin](images/plugin_installation/image7.png)
 
-* The plugin now is activated, please see the [[usage]] page for further instuctions on how to use the plugin.
+* The plugin now is activated, please see the [[usage]] page for further instructions on how to use the plugin.
